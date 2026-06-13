@@ -1,2 +1,1 @@
-# Pompeia
-Jogo 2D de plataforma feito em Java com Swing. Conta com game loop via Timer, gravidade e pulo, colisão com plataformas usando hitbox separado da imagem, wrap horizontal de tela e suporte a teclado (WASD e setas).
+Projeto de jogo 2D de plataforma desenvolvido em Java puro com Swing. Implementa um game loop com Timer, sistema de gravidade e pulo, colisão com plataformas via hitbox independente da imagem, wrap horizontal de tela e controles por teclado (WASD e setas direcionais). Estruturado em cinco classes: JanelaPrincipal, Fase, Player, Plataforma e ColisaoHelper.
